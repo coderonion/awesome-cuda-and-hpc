@@ -824,6 +824,8 @@
 
         - [ONNX-MLIR](https://github.com/onnx/onnx-mlir) <img src="https://img.shields.io/github/stars/onnx/onnx-mlir?style=social"/> : Representation and Reference Lowering of ONNX Models in MLIR Compiler Infrastructure.
 
+        - [ONNX-MLIR to TFLite](https://github.com/FlashUnlimited2019/onnx-mlir-to-tflite) <img src="https://img.shields.io/github/stars/FlashUnlimited2019/onnx-mlir-to-tflite?style=social"/> : An MLIR-based compiler built on ONNX-MLIR that converts statically shaped ONNX models into builtin-only TFLite models, with graph optimization and layout-aware lowering.
+
         - [TPU-MLIR](https://github.com/sophgo/tpu-mlir) <img src="https://img.shields.io/github/stars/sophgo/tpu-mlir?style=social"/> : Machine learning compiler based on MLIR for Sophgo TPU. TPU-MLIR is an open-source machine-learning compiler based on MLIR for TPU. This project provides a complete toolchain, which can convert pre-trained neural networks from different frameworks into binary files bmodel that can be efficiently operated on TPUs.
 
         - [IREE](https://github.com/iree-org/iree) <img src="https://img.shields.io/github/stars/iree-org/iree?style=social"/> : IREE: Intermediate Representation Execution Environment. A retargetable MLIR-based machine learning compiler and runtime toolkit. [iree.dev/](http://iree.dev/)
