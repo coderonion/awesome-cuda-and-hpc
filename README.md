@@ -193,6 +193,7 @@
     - [Bruce-Lee-LY/cuda_hgemm](https://github.com/Bruce-Lee-LY/cuda_hgemm) <img src="https://img.shields.io/github/stars/Bruce-Lee-LY/cuda_hgemm?style=social"/> : Several optimization methods of half-precision general matrix multiplication (HGEMM) using tensor core with WMMA API and MMA PTX instruction.
 
     - [Bruce-Lee-LY/cuda_hgemv](https://github.com/Bruce-Lee-LY/cuda_hgemv) <img src="https://img.shields.io/github/stars/Bruce-Lee-LY/cuda_hgemv?style=social"/> : Several optimization methods of half-precision general matrix vector multiplication (HGEMV) using CUDA core.
+    - [zuhalsicim/int4-gemv-cuda](https://github.com/zuhalsicim/int4-gemv-cuda) <img src="https://img.shields.io/github/stars/zuhalsicim/int4-gemv-cuda?style=social"/> : Fused W4A16 CUDA GEMV for LLM decode. On an RTX PRO 6000 Blackwell, 3.57x fp16 cuBLAS at batch 1 on 8192x8192; Tensor-Core fp16 overtakes at batch 16.
 
     - [enp1s0/ozIMMU](https://github.com/enp1s0/ozIMMU) <img src="https://img.shields.io/github/stars/enp1s0/ozIMMU?style=social"/> : FP64 equivalent GEMM via Int8 Tensor Cores using the Ozaki scheme. [arxiv.org/abs/2306.11975](https://arxiv.org/abs/2306.11975)
 
