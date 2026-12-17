@@ -801,6 +801,7 @@
     - #### Triton Inference Framework
 
         - [harleyszhang/lite_llama](https://github.com/harleyszhang/lite_llama) <img src="https://img.shields.io/github/stars/harleyszhang/lite_llama?style=social"/> : The llama model inference lite framework by triton.
+        - [VeryHappyBeaver/ThorInfer](https://github.com/VeryHappyBeaver/ThorInfer) <img src="https://img.shields.io/github/stars/VeryHappyBeaver/ThorInfer?style=social"/> : Native Blackwell SM110 FP8 & NVFP4 runtime (CuTe DSL + Triton Gluon) for OpenPI π0.5 VLA on NVIDIA Jetson AGX Thor (19.0 ms / 52.6 Hz E2E, 2.57× vs. TensorRT).
 
 
   - ### MLIR Frameworks
