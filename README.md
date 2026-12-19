@@ -451,7 +451,7 @@
 
         - [Kernel-Atlas](https://github.com/nazeeh111/Kernel-Atlas) <img src="https://img.shields.io/github/stars/nazeeh111/Kernel-Atlas?style=social"/> : Open-source atlas and benchmark suite for GPU kernel optimization with reproducible timings.
 
-- [te42kyfo/gpu-benches](https://github.com/te42kyfo/gpu-benches) <img src="https://img.shields.io/github/stars/te42kyfo/gpu-benches?style=social"/> : collection of benchmarks to measure basic GPU capabilities.
+        - [te42kyfo/gpu-benches](https://github.com/te42kyfo/gpu-benches) <img src="https://img.shields.io/github/stars/te42kyfo/gpu-benches?style=social"/> : collection of benchmarks to measure basic GPU capabilities.
 
 
 
