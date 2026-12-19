@@ -449,6 +449,8 @@
 
         - [FlagPerf](https://github.com/FlagOpen/FlagPerf) <img src="https://img.shields.io/github/stars/FlagOpen/FlagPerf?style=social"/> : FlagPerf is an open-source software platform for benchmarking AI chips. FlagPerf是智源研究院联合AI硬件厂商共建的一体化AI硬件评测引擎，旨在建立以产业实践为导向的指标体系，评测AI硬件在软件栈组合（模型+框架+编译器）下的实际能力。
 
+        - [Kernel-Atlas](https://github.com/nazeeh111/Kernel-Atlas) <img src="https://img.shields.io/github/stars/nazeeh111/Kernel-Atlas?style=social"/> : Open-source atlas and benchmark suite for GPU kernel optimization with reproducible timings.
+
         - [te42kyfo/gpu-benches](https://github.com/te42kyfo/gpu-benches) <img src="https://img.shields.io/github/stars/te42kyfo/gpu-benches?style=social"/> : collection of benchmarks to measure basic GPU capabilities.
 
 
