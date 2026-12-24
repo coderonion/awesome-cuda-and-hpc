@@ -343,6 +343,8 @@
 
             - [HIP](https://github.com/ROCm/HIP) <img src="https://img.shields.io/github/stars/ROCm/HIP?style=social"/> : HIP: C++ Heterogeneous-Compute Interface for Portability. HIP is a C++ Runtime API and Kernel Language that allows developers to create portable applications for AMD and NVIDIA GPUs from single source code. [rocmdocs.amd.com/projects/HIP/](https://rocmdocs.amd.com/projects/HIP/)
 
+            - [Tbench Zero](https://github.com/Tbench-AI/zero) <img src="https://img.shields.io/github/stars/Tbench-AI/zero?style=social"/> : Apache-2.0 Z3-verified multi-vendor GPU kernel language and standalone C11 + libz3 AOT compiler emitting zero-dependency CUDA (sm_90a Hopper WGMMA, sm_100), AMD ROCm HIP (gfx942), Apple Metal 3.1, Vulkan SPIR-V, and CPU C11, with physical H100 benchmarks (enchmarks/results_h100.json) and Stage-3 self-hosting.
+
 
         - ##### Python Version
 
