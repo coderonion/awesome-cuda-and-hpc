@@ -364,6 +364,8 @@
 
             - [ZLUDA](https://github.com/vosen/ZLUDA) <img src="https://img.shields.io/github/stars/vosen/ZLUDA?style=social"/> : CUDA on AMD GPUs.
 
+            - [cleett/amda](https://github.com/cleett/amda) <img src="https://img.shields.io/github/stars/cleett/amda?style=social"/> : CUDA-compatible runtime and compiler that runs unmodified CUDA binaries on AMD GPUs without ROCm. Written in std-only Rust.
+
             - [Rust-CUDA](https://github.com/Rust-GPU/Rust-CUDA) <img src="https://img.shields.io/github/stars/Rust-GPU/Rust-CUDA?style=social"/> : Ecosystem of libraries and tools for writing and executing fast GPU code fully in Rust.
 
             - [cudarc](https://github.com/coreylowman/cudarc) <img src="https://img.shields.io/github/stars/coreylowman/cudarc?style=social"/> : cudarc: minimal and safe api over the cuda toolkit.
